@@ -6,21 +6,119 @@
     <title>Assignment 06</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .active{
+            background: blue;
+            color: white;
+        }
+    </style>
 </head>
 <body>
     <header>
         <nav>
-            <div class="navbar bg-base-100 shadow-sm">
+            <div class="navbar bg-base-100 shadow-sm px-7">
                 <div class="navbar-start">
                 
-                <a class="btn btn-ghost text-xl">daisyUI</a>
+                <p class="btn btn-ghost text-xl">English <img src="assets/logo.png" alt=""> <span>জানালা</span></p>
                 </div>
                 
-                <div class="navbar-end">
-                <a class="btn">Button</a>
+                <div class="navbar-end gap-5">
+                <button class="btn hover:bg-blue-800 hover:text-white"> <img src="assets/fa-circle-question.png" alt="">FAQ</button>
+                <button class="btn hover:bg-blue-800 hover:text-white"> <img src="assets/fa-book-open.png" alt="">Learn</button>
+                <button class="btn hover:bg-blue-800 hover:text-white"><img src="assets/fa-arrow-right-from-bracket.png" alt="">Logout</button>
+                
                 </div>
             </div>
         </nav>
     </header>
+    <main>
+        <div class="flex justify-between">
+            <div class="px-8 pt-40">
+                <div class="pl-4">
+                    <h1 class=" pb-2 text-4xl font-bold"><span class="text-blue-500">English</span> is Easy!!!</h1>
+                <p class="text-1xl">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
+                </div>
+                <fieldset class="fieldset w-xs p-4 rounded-box">
+                    <input type="email" class="input" placeholder="Enter Your Name" />
+                    <input type="password" class="input" placeholder="Enter Your Password(123456)"/>
+                    <div>
+                        <button class="btn btn-primary ">Get Started</button>
+                    </div>
+                </fieldset>
+            </div>
+            <div>
+                <img src="assets/hero-student.png" alt="">
+            </div>
+        </div>
+        <section>
+            <h1 class="text-center text-3xl font-semibold "><span class="text-blue-500">Let's</span> Learn Vocabularies</h1>
+        </section>
+
+        <section onclick="loadCard()" id="btn-container"  class="flex py-5 justify-center gap-7">
+        </section>
+        <section id="card-container" class="grid lg:grid-cols-3 gap-5">
+            <div class="py-20 col-span-full text-center flex flex-col justify-center items-center bg-gray-200 rounded-2xl">
+                <img class="bg-gray-200" src="assets/alert-error.png" alt="">
+                <p class=" ">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
+                <p class="text-4xl font-bold pt-3 ">নেক্সট Lesson এ যান</p>
+            </div>
+        </section>
+        <section>
+            <h1 class="text-center pt-16 text-3xl font-bold pt-10 pb-10"><span class="text-blue-500">Frequently</span> Asked Questions</h1>
+            <div class="pb-28">
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" checked="checked" />
+                    <div class="collapse-title font-semibold">1.How can I start learning English on this website?</div>
+                    <div class="collapse-content text-sm">1. Practice Conversations – Talk with me in English, and I’ll correct your mistakes and suggest better ways to say <br>
+                        2.Grammar & Vocabulary – Ask me about grammar rules, new words, or idioms. <br>
+                        3.Writing Help – Share something you’ve written, and I’ll correct and improve it.
+                        </div>
+                  </div>
+                  <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title font-semibold">2.Is this website free to use?</div>
+                    <div class="collapse-content text-sm">Yes, you can use this website for free! You can chat with me, ask questions, and practice English without paying. However, there may be some advanced features or limits depending on your account type. Let me know how I can help you!</div>
+                </div>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title font-semibold">3.  Do I need to create an account?</div>
+                    <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+                </div>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title font-semibold">4. How can I build my English vocabulary?</div>
+                    <div class="collapse-content text-sm">No, you don’t need to create an account to chat with me and learn English. However, if you want to save your progress, access more features, or have a personalized learning experience, creating an account might be helpful.</div>
+                </div>
+                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                    <input type="radio" name="my-accordion-2" />
+                    <div class="collapse-title font-semibold">5. Do you offer certificates for completed courses?</div>
+                    <div class="collapse-content text-sm">No, I don’t offer certificates because this website is mainly for chatting and learning informally. However, if you're looking for English courses with certificates, I can recommend some online platforms like</div>
+                </div>
+            </div>
+              
+            
+        </section>
+    </main>
+    <footer>
+        <footer class=" footer sm:footer-horizontal  p-10 justify-between border-t-2 border-pink-300 pt-11">
+            <aside>
+                <p class="btn btn-ghost text-xl">English <img src="assets/logo.png" alt=""> <span>জানালা</span></p>
+              <p class="pl-4">
+                ইংরেজি শিখুন সহজে
+                <br />
+                Providing ED-Tech Applications since 2025
+              </p>
+            </aside>
+            <nav>
+              <h6 class="footer-title">Follow us</h6>
+              <div class="grid grid-flow-col gap-4">
+                <img src="assets/fb-thumb.png" alt="">
+                <img class="pt-1" src="assets/youtube-thumb.png" alt="">
+                <img src="assets/instagram-thumb.png" alt="">
+              </div>
+            </nav>
+          </footer>
+    </footer>
+    <script src="style/index.js"></script>
 </body>
 </html>
