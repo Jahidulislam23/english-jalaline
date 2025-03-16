@@ -1,124 +1,271 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Assignment 06</title>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <style>
-        .active{
-            background: blue;
-            color: white;
-        }
+      .active {
+        background: blue;
+        color: white;
+      }
+      .hind-siliguri-bold {
+        font-family: "Hind Siliguri", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <nav>
-            <div class="navbar bg-base-100 shadow-sm px-7">
-                <div class="navbar-start">
-                
-                <p class="btn btn-ghost text-xl">English <img src="assets/logo.png" alt=""> <span>জানালা</span></p>
-                </div>
-                
-                <div class="navbar-end gap-5">
-                <button class="btn hover:bg-blue-800 hover:text-white"> <img src="assets/fa-circle-question.png" alt="">FAQ</button>
-                <button class="btn hover:bg-blue-800 hover:text-white"> <img src="assets/fa-book-open.png" alt="">Learn</button>
-                <button class="btn hover:bg-blue-800 hover:text-white"><img src="assets/fa-arrow-right-from-bracket.png" alt="">Logout</button>
-                
-                </div>
-            </div>
-        </nav>
+      <nav id="navberBox" class="id">
+        <div class="navbar bg-base-100 shadow-sm px-7">
+          <div class="navbar-start">
+            <p class="btn btn-ghost text-xl hind-siliguri-bold">
+              English <img src="assets/logo.png" alt="" /> <span>জানালা</span>
+            </p>
+          </div>
+
+          <div class="navbar-end gap-5">
+            <a
+              href="#questions"
+              id="btn-button"
+              class="btn hover:bg-blue-800 hover:text-white"
+            >
+              <img src="assets/fa-circle-question.png" alt="" />FAQ</a
+            >
+            <a
+              href="#navbar-box"
+              id="btn-buttonBox"
+              class="btn hover:bg-blue-800 hover:text-white"
+            >
+              <img src="assets/fa-book-open.png" alt="" />Learn</a
+            >
+            <button onclick="my_modal_1" id="btn-buttonLogout" class="btn hover:bg-blue-800 hover:text-white">
+              <img src="assets/fa-arrow-right-from-bracket.png" alt="" />Logout
+            </button>
+          </div>
+        </div>
+      </nav>
     </header>
     <main>
-        <div class="flex justify-between">
-            <div class="px-8 pt-40">
-                <div class="pl-4">
-                    <h1 class=" pb-2 text-4xl font-bold"><span class="text-blue-500">English</span> is Easy!!!</h1>
-                <p class="text-1xl">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
-                </div>
-                <fieldset class="fieldset w-xs p-4 rounded-box">
-                    <input type="email" class="input" placeholder="Enter Your Name" />
-                    <input type="password" class="input" placeholder="Enter Your Password(123456)"/>
-                    <div>
-                        <button class="btn btn-primary ">Get Started</button>
-                    </div>
-                </fieldset>
-            </div>
-            <div>
-                <img src="assets/hero-student.png" alt="">
-            </div>
-        </div>
-        <section>
-            <h1 class="text-center text-3xl font-semibold "><span class="text-blue-500">Let's</span> Learn Vocabularies</h1>
-        </section>
-
-        <section onclick="loadCard()" id="btn-container"  class="flex py-5 justify-center gap-7">
-        </section>
-        <section id="card-container" class="grid lg:grid-cols-3 gap-5">
-            <div class="py-20 col-span-full text-center flex flex-col justify-center items-center bg-gray-200 rounded-2xl">
-                <img class="bg-gray-200" src="assets/alert-error.png" alt="">
-                <p class=" ">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
-                <p class="text-4xl font-bold pt-3 ">নেক্সট Lesson এ যান</p>
-            </div>
-        </section>
-        <section>
-            <h1 class="text-center pt-16 text-3xl font-bold pt-10 pb-10"><span class="text-blue-500">Frequently</span> Asked Questions</h1>
-            <div class="pb-28">
-                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
-                    <input type="radio" name="my-accordion-2" checked="checked" />
-                    <div class="collapse-title font-semibold">1.How can I start learning English on this website?</div>
-                    <div class="collapse-content text-sm">1. Practice Conversations – Talk with me in English, and I’ll correct your mistakes and suggest better ways to say <br>
-                        2.Grammar & Vocabulary – Ask me about grammar rules, new words, or idioms. <br>
-                        3.Writing Help – Share something you’ve written, and I’ll correct and improve it.
-                        </div>
-                  </div>
-                  <div class="collapse collapse-arrow bg-base-100 border border-base-300">
-                    <input type="radio" name="my-accordion-2" />
-                    <div class="collapse-title font-semibold">2.Is this website free to use?</div>
-                    <div class="collapse-content text-sm">Yes, you can use this website for free! You can chat with me, ask questions, and practice English without paying. However, there may be some advanced features or limits depending on your account type. Let me know how I can help you!</div>
-                </div>
-                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
-                    <input type="radio" name="my-accordion-2" />
-                    <div class="collapse-title font-semibold">3.  Do I need to create an account?</div>
-                    <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
-                </div>
-                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
-                    <input type="radio" name="my-accordion-2" />
-                    <div class="collapse-title font-semibold">4. How can I build my English vocabulary?</div>
-                    <div class="collapse-content text-sm">No, you don’t need to create an account to chat with me and learn English. However, if you want to save your progress, access more features, or have a personalized learning experience, creating an account might be helpful.</div>
-                </div>
-                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
-                    <input type="radio" name="my-accordion-2" />
-                    <div class="collapse-title font-semibold">5. Do you offer certificates for completed courses?</div>
-                    <div class="collapse-content text-sm">No, I don’t offer certificates because this website is mainly for chatting and learning informally. However, if you're looking for English courses with certificates, I can recommend some online platforms like</div>
-                </div>
-            </div>
-              
-            
-        </section>
-    </main>
-    <footer>
-        <footer class=" footer sm:footer-horizontal  p-10 justify-between border-t-2 border-pink-300 pt-11">
-            <aside>
-                <p class="btn btn-ghost text-xl">English <img src="assets/logo.png" alt=""> <span>জানালা</span></p>
-              <p class="pl-4">
-                ইংরেজি শিখুন সহজে
+      <section id="navbar">
+        <div class="flex justify-between ">
+          <div class="px-8 pt-40">
+            <div class="pl-4">
+              <h1 class="pb-2 text-4xl font-bold">
+                <span class="text-blue-500">English</span> is Easy!!!
+              </h1>
+              <p class="text-1xl hind-siliguri-bold">
+                আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন
+                অথবা <br />
+                আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে
                 <br />
-                Providing ED-Tech Applications since 2025
+                যাবে অন্য একটি Level এ
               </p>
-            </aside>
-            <nav>
-              <h6 class="footer-title">Follow us</h6>
-              <div class="grid grid-flow-col gap-4">
-                <img src="assets/fb-thumb.png" alt="">
-                <img class="pt-1" src="assets/youtube-thumb.png" alt="">
-                <img src="assets/instagram-thumb.png" alt="">
+            </div>
+            <form id="login-form" class="fieldset w-xs p-4 rounded-box">
+              <input
+                id="username"
+                type="name"
+                class="input"
+                placeholder="Enter Your Name"
+              />
+              <input
+                id="password"
+                type="password"
+                class="input"
+                placeholder="Enter Your Password(123456)"
+              />
+              <div>
+                <button type="submit" id="next-btn" class="btn btn-primary">
+                  Get Started
+                </button>
               </div>
-            </nav>
-          </footer>
+            </form>
+          </div>
+          <div>
+            <img src="assets/hero-student.png" alt="" />
+          </div>
+        </div>
+      </section>
+      <section id="navbar-box">
+        <h1 class="text-center text-5xl font-bold pt-48">
+          <span class="text-blue-500">Let's</span> Learn Vocabularies
+        </h1>
+      </section>
+
+      <section
+        onclick="loadCard()"
+        id="btn-container"
+        class="flex py-5 justify-center gap-7 hind-siliguri-bold"
+      ></section>
+
+      <section id="loader" class="text-center py-5 hidden">
+        <span class="loading loading-dots loading-xl"></span>
+      </section>
+
+      <!-- You can open the modal using ID.showModal() method -->
+      <!-- <button class="btn" onclick="my_modal_4.showModal()">open modal</button> -->
+      <dialog id="my_modal_4" class="modal">
+        <div class="modal-box">
+          <div id="details-container"></div>
+          <div class="modal-action rounded-2xl">
+            <div>
+              <form method="dialog">
+                <!-- if there is a button, it will close the modal -->
+                <button class="btn bg-blue-600 text-white">
+                  Complete Learning
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </dialog>
+
+      <section id="card-container" class="grid lg:grid-cols-3 gap-5 ">
+        <div
+          class="py-20 col-span-full text-center flex flex-col justify-center items-center bg-gray-200 rounded-2xl"
+        >
+          <!-- <img class="bg-gray-200" src="assets/alert-error.png" alt=""> -->
+          <p class="hind-siliguri-bold">আপনি এখনো কোন Lesson Select করেন ন</p>
+          <p class="text-4xl font-bold pt-3 hind-siliguri-bold">
+            একটি Lesson Select করুন।
+          </p>
+        </div>
+      </section>
+      <section id="questions" class="container pt-48">
+        <h1 class="text-center pt-16 text-3xl font-bold pt-10 pb-10">
+          <span class="text-blue-500">Frequently</span> Asked Questions
+        </h1>
+        <div class="pb-28">
+          <div
+            class="collapse collapse-arrow bg-base-100 border border-base-300"
+          >
+            <input type="radio" name="my-accordion-2" checked="checked" />
+            <div class="collapse-title font-semibold">
+              1.How can I start learning English on this website?
+            </div>
+            <div class="collapse-content text-sm">
+              1. Practice Conversations – Talk with me in English, and I’ll
+              correct your mistakes and suggest better ways to say <br />
+              2.Grammar & Vocabulary – Ask me about grammar rules, new words, or
+              idioms. <br />
+              3.Writing Help – Share something you’ve written, and I’ll correct
+              and improve it.
+            </div>
+          </div>
+          <div
+            class="collapse collapse-arrow bg-base-100 border border-base-300"
+          >
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">
+              2.Is this website free to use?
+            </div>
+            <div class="collapse-content text-sm">
+              Yes, you can use this website for free! You can chat with me, ask
+              questions, and practice English without paying. However, there may
+              be some advanced features or limits depending on your account
+              type. Let me know how I can help you!
+            </div>
+          </div>
+          <div
+            class="collapse collapse-arrow bg-base-100 border border-base-300"
+          >
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">
+              3. Do I need to create an account?
+            </div>
+            <div class="collapse-content text-sm">
+              Go to "My Account" settings and select "Edit Profile" to make
+              changes.
+            </div>
+          </div>
+          <div
+            class="collapse collapse-arrow bg-base-100 border border-base-300"
+          >
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">
+              4. How can I build my English vocabulary?
+            </div>
+            <div class="collapse-content text-sm">
+              No, you don’t need to create an account to chat with me and learn
+              English. However, if you want to save your progress, access more
+              features, or have a personalized learning experience, creating an
+              account might be helpful.
+            </div>
+          </div>
+          <div
+            class="collapse collapse-arrow bg-base-100 border border-base-300"
+          >
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">
+              5. Do you offer certificates for completed courses?
+            </div>
+            <div class="collapse-content text-sm">
+              No, I don’t offer certificates because this website is mainly for
+              chatting and learning informally. However, if you're looking for
+              English courses with certificates, I can recommend some online
+              platforms like
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer-id">
+      <footer
+        class="footer sm:footer-horizontal p-10 justify-between border-t-2 border-pink-300 pt-11 pb-24"
+      >
+        <aside>
+          <p class="btn btn-ghost text-xl hind-siliguri-bold">
+            English <img src="assets/logo.png" alt="" /> <span>জানালা</span>
+          </p>
+          <p class="pl-4 hind-siliguri-bold">
+            ইংরেজি শিখুন সহজে
+            <br />
+            Providing ED-Tech Applications since 2025
+          </p>
+        </aside>
+        <nav>
+          <h6 class="footer-title">Follow us</h6>
+          <div class="grid grid-flow-col gap-4">
+            <img src="assets/fb-thumb.png" alt="" />
+            <img class="pt-1" src="assets/youtube-thumb.png" alt="" />
+            <img src="assets/instagram-thumb.png" alt="" />
+          </div>
+        </nav>
+      </footer>
     </footer>
+    <!-- Open the modal using ID.showModal() method -->
+<!-- congratulations Modal -->
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <img class="w-48 justify-center mx-auto" src="assets/54044.jpg" alt="">
+    
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn btn-primary">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
     <script src="style/index.js"></script>
-</body>
+  </body>
 </html>
