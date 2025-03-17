@@ -1,55 +1,20 @@
-console.log("ami pai ci")
-// FAQ Button... 
-
-// document.getElementById("btn-button").addEventListener("click",()=>{
-//     document.getElementById("navbar").style.display="none";
-//     document.getElementById("navbar-box").style.display="none";
-//     document.getElementById("btn-container").style.display="none";
-//     document.getElementById("loader").style.display="none";
-//     document.getElementById("card-container").style.display="none";
-
-//     setTimeout(()=>{
-//         window.location.href="http://127.0.0.1:5500/index.html";
-//     },5000);
-
-// });
-
-// Learn Button...
-
-// document.getElementById("btn-buttonBox").addEventListener("click",()=>{
-//     document.getElementById("navbar").style.display="none"; 
-//     document.getElementById("loader").style.display="none";
-//     document.getElementById("my_modal_4").style.display="none";
-//     document.getElementById("card-container").style.display="none";
-//     document.getElementById("questions").style.display="none";
-//     document.getElementById("footer-id").style.display="none";
-//     setTimeout(()=>{
-//         window.location.href="http://127.0.0.1:5500/index.html";
-//     },5000);
-// });
-
 // Logout Button.... 
 
-// document.getElementById("btn-buttonLogout").addEventListener("click",()=>{
-//     document.getElementById("navberBox").style.display="none";
-//     document.getElementById("loader").style.display="none";
-//     document.getElementById("my_modal_4").style.display="none";
-//     document.getElementById("navbar-box").style.display="none";
+document.getElementById("btn-buttonLogout").addEventListener("click",()=>{
+    document.getElementById("navberBox").style.display="none";
+    document.getElementById("loader").style.display="none";
+    document.getElementById("my_modal_4").style.display="none";
+    document.getElementById("navbar-box").style.display="none";
     
     
-//     setTimeout((fixe)=>{
-//         window.location.href="http://127.0.0.1:5500/index.html";
-//     },5000);
-//     document.getElementById("card-container").style.display="none";
-//     document.getElementById("btn-container").style.display="none";
-//     document.getElementById("questions").style.display="none";
-// });
+    setTimeout(()=>{
+        window.location.href="http://127.0.0.1:5500/index.html";
+    },900000);
+    document.getElementById("card-container").style.display="none";
+    document.getElementById("btn-container").style.display="none";
+    document.getElementById("questions").style.display="none";
+});
 
-
-// const showLoaderBox=()=>{
-//     document.getElementById("navberBox").classList.remove("hidden");
-//     document.getElementById("card-container").classList.add("hidden");    
-// }
 
 // Login From
 
@@ -60,10 +25,6 @@ document.getElementById('login-form').addEventListener('submit', function(e) {
     if (!username) return alert('Please Tall Used Your Name First');
     if (password !== '123456') return alert('Wrong Password Cannot Admin To You Login code');
     document.getElementById("my_modal_1").showModal()
-    
-    document.querySelector('.navbar').style.display = 'none';
-    document.querySelector('.navbar-box').style.display = 'none';
-    document.querySelector('.card-container').style.display = 'none';
 });
 
 
